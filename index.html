@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>G — make stuff that sells out</title>
+<meta name="description" content="goo is a bright, fast creative studio for Gen-Z drops: ideate, write, design, story your SKUs, wireframe, launch and automate." />
+<meta name="theme-color" content="#FF4D9D" />
+<link rel="manifest" href="./manifest.webmanifest" />
+<link rel="icon" href="./icons/favicon-32.png" sizes="32x32" />
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon-180.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="G" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Shrikhand&family=Bagel+Fat+One&family=Pixelify+Sans:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.7.0/dist/tabler-icons.min.css" />
+<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+<div class="os" id="os">
+  <header class="bar">
+    <div class="logo">
+      <span class="gmark">G</span>
+    </div>
+    <div class="controls">
+      <div class="ctl">
+        <span class="ctl-lab">Font</span>
+        <select class="fontsel" id="fontsel" aria-label="Choose font">
+          <option value="Fredoka">Fredoka</option>
+          <option value="Shrikhand">Shrikhand</option>
+          <option value="Bagel Fat One">Bagel Fat</option>
+          <option value="Pixelify Sans">Pixel</option>
+        </select>
+      </div>
+      <div class="ctl ctl-color">
+        <span class="ctl-lab">Color</span>
+        <div class="dots" id="dots">
+          <button class="dot on" style="background:#FF4D9D" data-c="#FF4D9D" aria-label="Pink"></button>
+          <button class="dot" style="background:#2D6BFF" data-c="#2D6BFF" aria-label="Blue"></button>
+          <button class="dot" style="background:#FF6B2C" data-c="#FF6B2C" aria-label="Orange"></button>
+          <button class="dot" style="background:#9BE015" data-c="#9BE015" aria-label="Lime"></button>
+          <button class="dot" style="background:#9B6BFF" data-c="#9B6BFF" aria-label="Purple"></button>
+        </div>
+      </div>
+      <button class="editbtn" id="editBtn"><i class="ti ti-pencil"></i> <span id="editTxt">Edit</span></button>
+    </div>
+  </header>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="mq-track">
+      <span data-edit data-key="mq1">DROP IT HOT</span><span class="pip"></span><span data-edit data-key="mq2">NEW ARRIVALS DAILY</span><span class="pip"></span><span data-edit data-key="mq3">STEAL THE LOOK</span><span class="pip"></span><span data-edit data-key="mq4">BUDGET = BANGER</span><span class="pip"></span><span data-edit data-key="mq5">MADE TO GO VIRAL</span><span class="pip"></span><span data-edit data-key="mq6">SHIP IT FAST</span><span class="pip"></span>
+      <span>DROP IT HOT</span><span class="pip"></span><span>NEW ARRIVALS DAILY</span><span class="pip"></span><span>STEAL THE LOOK</span><span class="pip"></span><span>BUDGET = BANGER</span><span class="pip"></span><span>MADE TO GO VIRAL</span><span class="pip"></span><span>SHIP IT FAST</span><span class="pip"></span>
+    </div>
+  </div>
+
+  <section class="hero">
+    <span class="sticker s1" data-edit data-key="st1">NEW</span>
+    <span class="sticker s2" data-edit data-key="st2">VIRAL</span>
+    <span class="sticker s3" data-edit data-key="st3">$1 DROP</span>
+    <span class="sticker s4" data-edit data-key="st4">HOT</span>
+    <span class="sticker s5" data-edit data-key="st5">SALE</span>
+    <span class="sticker s6" data-edit data-key="st6">FRESH</span>
+    <h1 data-edit data-key="h1">Make stuff that<br><span class="hl">sells out.</span></h1>
+    <p data-edit data-key="hp">The whole creative engine for fast, affordable Gen-Z brands — ideate, write, design, story your SKUs, wireframe, launch and automate. All in one bright little studio.</p>
+    <div class="hero-btns">
+      <button class="btn-go" data-room="Launch Pad"><i class="ti ti-bolt"></i> Start a drop</button>
+      <button class="btn-go2" id="tourBtn">Take the tour</button>
+    </div>
+  </section>
+
+  <svg class="wave" viewBox="0 0 1200 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0,30 Q50,0 100,30 T200,30 T300,30 T400,30 T500,30 T600,30 T700,30 T800,30 T900,30 T1000,30 T1100,30 T1200,30 L1200,30 L0,30 Z"></path></svg>
+
+  <div class="sec-head">
+    <div><h2 data-edit data-key="rooms-h">your rooms</h2><div class="sh-tag">tap in — every room is a real tool</div></div>
+  </div>
+
+  <section class="rooms" id="rooms">
+    <button class="room r-pink" style="animation-delay:.02s" data-room="Idea Pop"><div><div class="r-ico"><i class="ti ti-bulb"></i></div><h3 data-edit data-key="rm1">Idea Pop</h3><p>Brainstorm drops, hooks &amp; viral concepts</p></div><span class="r-tag">brainstorm</span></button>
+    <button class="room r-cream" style="animation-delay:.06s" data-room="Copy Desk"><div><div class="r-ico"><i class="ti ti-pencil"></i></div><h3 data-edit data-key="rm2">Copy Desk</h3><p>Write, rewrite &amp; grammar-check every word</p></div><span class="r-tag">words</span></button>
+    <button class="room r-blue" style="animation-delay:.1s" data-room="Design Lab"><div><div class="r-ico"><i class="ti ti-palette"></i></div><h3 data-edit data-key="rm3">Design Lab</h3><p>Turn copy &amp; SKUs into scroll-stopping designs</p></div><span class="r-tag">copy → design</span></button>
+    <button class="room r-yellow" style="animation-delay:.14s" data-room="SKU Stories"><div><div class="r-ico"><i class="ti ti-package"></i></div><h3 data-edit data-key="rm4">SKU Stories</h3><p>Organize products &amp; give each one a story</p></div><span class="r-tag">catalog</span></button>
+    <button class="room r-mint" style="animation-delay:.18s" data-room="Wireframe"><div><div class="r-ico"><i class="ti ti-layout-2"></i></div><h3 data-edit data-key="rm5">Wireframe</h3><p>Drag-and-drop landing pages, fast</p></div><span class="r-tag">build</span></button>
+    <button class="room r-orange" style="animation-delay:.22s" data-room="Launch Pad"><div><div class="r-ico"><i class="ti ti-rocket"></i></div><h3 data-edit data-key="rm6">Launch Pad</h3><p>Approvals, routing &amp; launch plans</p></div><span class="r-tag">ship it</span></button>
+    <button class="room r-purple" style="animation-delay:.26s" data-room="Academy"><div><div class="r-ico"><i class="ti ti-school"></i></div><h3 data-edit data-key="rm7">Academy</h3><p>Bite-size lessons with an AI tutor</p></div><span class="r-tag">learn</span></button>
+    <button class="room r-lime" style="animation-delay:.3s" data-room="Auto Flows"><div><div class="r-ico"><i class="ti ti-bolt"></i></div><h3 data-edit data-key="rm8">Auto Flows</h3><p>Automate the boring bits end-to-end</p></div><span class="r-tag">automate</span></button>
+    <button class="room r-cream" style="animation-delay:.34s" data-room="Swipe Vault"><div><div class="r-ico"><i class="ti ti-bookmark"></i></div><h3 data-edit data-key="rm9">Swipe Vault</h3><p>Saved refs, templates &amp; swipe files</p></div><span class="r-tag">inspo</span></button>
+  </section>
+
+  <section class="aibar">
+    <div class="ai-t"><i class="ti ti-sparkles"></i> <span data-edit data-key="ai-t">Make it now</span></div>
+    <div class="ai-s" data-edit data-key="ai-s">Type a product or a SKU — get a drop name, copy, and a design direction instantly.</div>
+    <div class="ai-row">
+      <input class="ai-in" id="aiIn" placeholder="e.g. mini phone fan, under $2, summer drop..." />
+      <button class="ai-send" id="aiSend" aria-label="Generate"><i class="ti ti-arrow-right"></i></button>
+    </div>
+    <div class="ai-chips">
+      <button class="ai-chip">Cute mini phone fan, under $2, summer drop</button>
+      <button class="ai-chip">Y2K butterfly hair clips set, viral TikTok angle</button>
+      <button class="ai-chip">LED galaxy projector, cozy dorm aesthetic</button>
+      <button class="ai-chip">Pastel acrylic nail kit, affordable glow-up</button>
+    </div>
+    <div class="ai-result" id="aiResult" hidden></div>
+  </section>
+
+  <footer class="foot">
+    <h3 data-edit data-key="foot-h">Ready to pop off?</h3>
+    <button class="f-btn" data-room="Launch Pad"><i class="ti ti-rocket"></i> Build a drop</button>
+  </footer>
+  <div class="hint"><i class="ti ti-wand"></i> tip: change the font &amp; color up top, or hit Edit to rewrite every word — it all saves on your device</div>
+</div>
+
+<div class="modal-wrap" id="modalWrap" hidden>
+  <div class="modal" role="dialog" aria-modal="true">
+    <button class="modal-x" id="modalX" aria-label="Close"><i class="ti ti-x"></i></button>
+    <div class="modal-ico" id="modalIco"><i class="ti ti-bulb"></i></div>
+    <h2 class="modal-title" id="modalTitle">Room</h2>
+    <p class="modal-blurb" id="modalBlurb"></p>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<div class="install" id="install" hidden>
+  <span>Add G to your home screen</span>
+  <button id="installBtn">Install</button>
+  <button class="install-x" id="installX" aria-label="Dismiss"><i class="ti ti-x"></i></button>
+</div>
+
+<script src="./app.js"></script>
+</body>
+</html>
